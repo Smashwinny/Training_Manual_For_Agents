@@ -30,7 +30,8 @@ function Write-TestContent {
 
 New-Item -ItemType Directory -Path $temporaryRoot | Out-Null
 try {
-    $codexHomeName = 'Codex 员工规则'
+    $unicodeName = -join @([char]0x5458, [char]0x5DE5, [char]0x89C4, [char]0x5219)
+    $codexHomeName = "Codex $unicodeName"
     Push-Location -LiteralPath $temporaryRoot
     try {
         & $installer -CodexHome (Join-Path '.' $codexHomeName)
