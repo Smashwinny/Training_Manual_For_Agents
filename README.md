@@ -13,6 +13,7 @@
 | [`manual/ONBOARDING.md`](manual/ONBOARDING.md) | 不同 Agent 的通用接入流程 |
 | [`manual/OPERATING_PLAYBOOK.md`](manual/OPERATING_PLAYBOOK.md) | 与规则编号对应的执行示例 |
 | [`manual/SCENARIO_TESTS.md`](manual/SCENARIO_TESTS.md) | 规则行为的场景回归检查 |
+| [`manual/projects/FEISHU_LOG_RELAY.md`](manual/projects/FEISHU_LOG_RELAY.md) | 飞书日志分析机器人项目经验手册：IM 附件驱动本机 Agent 的踩坑档案与交接清单 |
 | [`CHANGELOG.md`](CHANGELOG.md) | 手册版本与变更记录 |
 | [`scripts/install-codex.ps1`](scripts/install-codex.ps1) | Codex 全局安装入口 |
 | [`scripts/validate.ps1`](scripts/validate.ps1) | 本地结构与内容校验入口 |
