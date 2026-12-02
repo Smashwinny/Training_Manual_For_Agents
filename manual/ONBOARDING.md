@@ -68,3 +68,7 @@ pwsh -NoProfile -File ./scripts/smoke-test.ps1
 第一组用于 Windows PowerShell 5.1，第二组用于 PowerShell 7。首次执行前应先审阅脚本内容。回归脚本仅使用系统临时目录，不会修改真实 `CODEX_HOME`。
 
 校验通过后，再在新的 Agent 会话中确认实际加载的文件与版本。
+
+## 硬件与 Linux 运维岗位
+
+处理整机卡顿、功耗、显示或系统资源问题时，在上述通用文件之后显式读取[硬件同事经验入口](roles/HARDWARE_LINUX.md)及相关案例；EMP-018 定义诊断基线要求。入口文件存在不代表平台会自动加载，接入回执需列出实际读取的文件。
