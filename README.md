@@ -84,3 +84,7 @@ pwsh -NoProfile -File ./scripts/smoke-test.ps1
 第一组命令用于 Windows PowerShell 5.1，第二组用于 PowerShell 7。`-ExecutionPolicy Bypass` 只作用于本次启动的 Windows PowerShell 进程；非 Windows 平台不使用该开关。首次运行前仍应先审阅脚本内容。回归脚本只在系统临时目录中安装并在结束时清理，不会改动真实 `CODEX_HOME`。
 
 提交前至少确认 Markdown 链接有效、中文编码正常、行尾一致，并让一个全新会话复述其实际加载的指令来源。
+
+## 岗位经验入口
+
+- [硬件与 Linux 运维同事](manual/roles/HARDWARE_LINUX.md)：整机性能基线、功耗/频率与换页优先核查，以及2026-12-02卡顿恢复案例。通过[入职入口](manual/ONBOARDING.md)显式加载。
