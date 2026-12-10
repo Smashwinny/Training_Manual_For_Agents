@@ -205,7 +205,7 @@ if ($textContentByPath.ContainsKey($agentsPath)) {
         Add-Failure 'AGENTS.md contains duplicate EMP-nnn rule headings.'
     }
     for ($index = 0; $index -lt $ruleIds.Count; $index++) {
-        $expected = 'EMP-{0:D3}' -f ($index + 1)
+        $expected = 'EMP-{0:D3}' -f $index
         if ($ruleIds[$index] -ne $expected) {
             Add-Failure "Rule sequence error: expected $expected, found $($ruleIds[$index])."
             break
